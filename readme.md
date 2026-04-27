@@ -646,4 +646,5 @@ sur Microsoft Azure, comprenant :
 
 ---
 
-*TP réalisé dans le cadre d'un projet de formation en cybersécurité cloud — Mini SOC Azure*
+*TP réalisé dans le cadre d'un projet de formation en cybersécurité cloud — Mini SOC Azure*#   a z u r e - c y b e r - d a s h b o a r d  
+ 

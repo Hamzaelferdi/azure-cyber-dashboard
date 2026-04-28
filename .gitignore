@@ -1,0 +1,6 @@
+.ssh/
+*.pem
+id_rsa
+id_ed25519
+*.key
+.env

@@ -29,13 +29,13 @@
 
 Avant de commencer, assure-toi d'avoir :
 
-- [ ] Un compte **Microsoft Azure** actif ([créer un compte gratuit](https://azure.microsoft.com/free/))
+- [x] Un compte **Microsoft Azure** actif ([créer un compte gratuit](https://azure.microsoft.com/free/))
   - Le compte gratuit offre **200$ de crédits** valables 30 jours
-- [ ] Un terminal avec un client SSH installé :
+- [x] Un terminal avec un client SSH installé :
   - **Windows** : PowerShell, Windows Terminal, ou [PuTTY](https://putty.org/)
   - **macOS / Linux** : Terminal natif
-- [ ] Un navigateur web moderne (Chrome, Edge recommandé pour Azure Portal)
-- [ ] (Optionnel) **Power BI Desktop** installé sur ta machine → [Télécharger](https://powerbi.microsoft.com/fr-fr/downloads/)
+- [x] Un navigateur web moderne (Chrome, Edge recommandé pour Azure Portal)
+- [x] (Optionnel) **Power BI Desktop** installé sur ta machine → [Télécharger](https://powerbi.microsoft.com/fr-fr/downloads/)
 
 ---
 
@@ -94,7 +94,7 @@ Avant de commencer, assure-toi d'avoir :
    | Groupe de ressources | `rg-cybersecurity-lab` |
    | Nom de la machine virtuelle | `vm-soc-lab` |
    | Région | `France Central` |
-   | Image | `Ubuntu Server 22.04 LTS` |
+   | Image | `Ubuntu Server 24.04 LTS` |
    | Taille | `Standard_B1s` (1 vCPU, 1 Go RAM — niveau gratuit) |
    | Type d'authentification | `Clé publique SSH` |
    | Nom d'utilisateur | `azureuser` |
@@ -123,7 +123,7 @@ Avant de commencer, assure-toi d'avoir :
 
 1. Va dans **Machines virtuelles** → clique sur `vm-soc-lab`
 2. Dans l'onglet **"Vue d'ensemble"**, note l'**Adresse IP publique**
-   - Exemple : `20.93.145.12`
+   - Exemple : `20.93.145.12` (74.234.186.100)
 
 ---
 
@@ -162,7 +162,7 @@ sudo systemctl status ssh
 
 ---
 
-### 2.4 — Installer Fail2ban
+### 2.4 — Installer Fail2ban 
 
 > Fail2ban surveille les tentatives de connexion échouées et bannit les IPs suspectes. Il génère des logs que Sentinel va analyser.
 
@@ -646,5 +646,6 @@ sur Microsoft Azure, comprenant :
 
 ---
 
-*TP réalisé dans le cadre d'un projet de formation en cybersécurité cloud — Mini SOC Azure*#   a z u r e - c y b e r - d a s h b o a r d  
+*TP réalisé dans le cadre d'un projet de formation en cybersécurité cloud — Mini SOC Azure*#   a z u r e - c y b e r - d a s h b o a r d 
+ 
  
